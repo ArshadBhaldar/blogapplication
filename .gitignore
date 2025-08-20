@@ -1,0 +1,50 @@
+# Ignore node_modules folder - downloaded dependencies, never commit these!
+node_modules/
+
+# VSCode editor settings (optional, only if you use VSCode)
+.vscode/
+
+# Logs - application runtime/output logs, not needed in version control
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency and package lock files (keep only if your team decides to track these)
+# package-lock.json
+# yarn.lock
+
+# OS and IDE-specific files - generated locally, not part of your source code
+.DS_Store         # macOS Finder settings
+Thumbs.db         # Windows Explorer settings
+.env              # Environment variable definitions (never commit secrets!)
+.env.*            # Any other .env files
+
+# Build outputs - compiled JS, minified files, etc.
+dist/
+build/
+coverage/
+
+# Jest test coverage files
+coverage/
+
+# NPM/Caching folders
+.npm/
+.cache/
+
+# Optional: editor backups, system junk
+*.swp             # vi/vim swap files
+*.swo
+*.tmp
+*.bak
+
+# Ignore by pattern - example of wildcard (all .tmp files, all .bak files, etc.)
+*.tmp
+*.bak
+
+# Optional: If you use these JS tools
+.sass-cache/
+.next/
+out/
+.idea/
